@@ -179,7 +179,7 @@ Clone or download this repository first, then run the following from its folder:
 python -m http.server 8080 --directory docs
 ```
 
-Open <http://localhost:8080>. For the hosted version, use [Agent Finder](https://dustingarner1975.github.io/localmark-tools/) without installing anything. It displays LocalMark’s stored observations, not a new live probe of the publisher. Cards are scheduled for a fresh fetch every two hours, and each result shows its observation time. Card reachability, endpoint TLS, A2A responses and signatures are separate signals; none guarantees task performance or provider identity.
+Open <http://localhost:8080>. For the hosted version, use [Agent Finder](https://dustingarner1975.github.io/localmark-tools/) without installing anything. It displays LocalMark’s stored observations, not a new live probe of the publisher. Cards are scheduled for a fresh check every 6–12 hours, with publisher backoff. Each result shows when the evidence was recorded. Card reachability, endpoint TLS, A2A responses and signatures are separate signals; none guarantees task performance or provider identity.
 
 The app calls only LocalMark’s public read-only API and keeps no second agent index. Publisher card content belongs to its publishers. The client code is MIT licensed; LocalMark’s observations have a separate [CC BY 4.0 data licence](https://localmark.ai/data). See the [API guide](https://localmark.ai/for-agents).
 
